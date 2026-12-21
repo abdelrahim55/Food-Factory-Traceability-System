@@ -1,0 +1,12 @@
+﻿# Q01_ForwardTrace | @LotCode=L01
+PalletCode | ShipmentReference | ShipmentStatus
+------------------------------------------------------------------------
+P01 | SH01 | Dispatched
+P02 | SH01 | Dispatched
+P03 | SH02 | Dispatched
+P05 | SH04 | Dispatched
+P06 | SH05 | Dispatched
+P10 | SH09 | Dispatched
+P11 | SH10 | Dispatched
+P16 | SH15 | Planned
+P17 |  | 

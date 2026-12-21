@@ -1,0 +1,6 @@
+﻿# Q03_AllergenVersions | @Allergen=Milk
+"RecipeName","VersionNumber","EffectiveFrom","EffectiveTo","UsesAllergen"
+"Nile tea biscuit","1","2026-11-01T00:00:00","2026-12-05T00:00:00","No"
+"Nile tea biscuit","2","2026-12-05T00:00:00","2026-12-06T00:00:00","Yes"
+"Nile tea biscuit","3","2026-12-06T00:00:00","","Yes"
+"Chocolate biscuit","1","2026-11-01T00:00:00","","Yes"

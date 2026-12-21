@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-12T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="erd-main" name="01 End-to-End Genealogy">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1350" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Supplier&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;supplier name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;supplier reference&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;contact details&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="50" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Ingredient&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;ingredient name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;base unit&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="360" y="50" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;IngredientLot&lt;/div&gt;&lt;div style=&quot;background-color:#DDF1EE;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;internal lot code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;supplier lot reference&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;received / usable kg&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;receipt / expiry dates&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DDF1EE;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="240" width="230" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;BatchLotConsumption&lt;/div&gt;&lt;div style=&quot;background-color:#FCE8CC;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;actual quantity (kg)&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;consumption date/time&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#FCE8CC;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="460" width="240" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;ProductionBatch&lt;/div&gt;&lt;div style=&quot;background-color:#DDF1EE;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;batch code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;start / completion time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;actual output kg&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DDF1EE;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="680" width="230" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;ReworkTransfer&lt;/div&gt;&lt;div style=&quot;background-color:#FCE8CC;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;transfer date/time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;transferred quantity (kg)&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;reason / note&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#FCE8CC;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="680" width="230" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Pack&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;pack code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;packing date/time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;net mass&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="900" width="200" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Pallet&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;pallet code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;created date/time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="500" y="900" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Shipment&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;shipment reference&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;dispatch date/time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="780" y="900" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Distributor&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;distributor name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;contact details&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="900" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Delivery&lt;/div&gt;&lt;div style=&quot;background-color:#FCE8CC;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;delivery date/time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;delivery reference&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#FCE8CC;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="1130" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Shop&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;shop code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;shop name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;location&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="1130" width="190" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="supplies (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="101" value="classifies lot (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="102" value="consumed via (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="103" value="direct use (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="6" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="104" value="source (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="6" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="105" value="destination (1 : 0..*)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="7" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="106" value="produces (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="6" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="107" value="assigned (0..1 : 0..*)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="108" value="shipped in (0..1 : 0..*)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="9" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="109" value="sent to (1 : 0..*)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="10" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="110" value="records (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="11" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="111" value="delivery (0..1 : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="8" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="112" value="destination (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="13" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="erd-recipe" name="02 Recipe Versions and Allergens">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Recipe&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;recipe name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;product name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="100" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;RecipeVersion&lt;/div&gt;&lt;div style=&quot;background-color:#DDF1EE;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;version number&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;effective from / to&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;approval status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DDF1EE;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="390" y="100" width="230" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;RecipeVersionIngredient&lt;/div&gt;&lt;div style=&quot;background-color:#FCE8CC;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;planned quantity&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;unit of measure&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#FCE8CC;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="750" y="100" width="250" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Ingredient&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;ingredient name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;base unit&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="100" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Allergen&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;allergen name&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;allergen code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;description&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="390" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;ProductionBatch&lt;/div&gt;&lt;div style=&quot;background-color:#DDF1EE;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;batch code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;production start&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DDF1EE;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="390" y="390" width="230" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="versions (1 : 0..*)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="101" value="version lines (1 : 1..*)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="102" value="planned in (0..* : 1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="5" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="103" value="batch uses version (1 : 0..*)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="7" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="104" value="allergen association (M:N)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#566273;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="erd-quarantine" name="03 Quarantine Targets">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="950" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;QuarantineAction&lt;/div&gt;&lt;div style=&quot;background-color:#FCE8CC;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;action reference&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;reason&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;start date/time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;optional closure date/time&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#FCE8CC;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="280" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;IngredientLot&lt;/div&gt;&lt;div style=&quot;background-color:#DDF1EE;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;internal lot code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;supplier lot reference&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DDF1EE;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="60" width="220" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;ProductionBatch&lt;/div&gt;&lt;div style=&quot;background-color:#DDF1EE;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;batch code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DDF1EE;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="250" width="220" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Pack&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;pack code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="440" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Pallet&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;pallet code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="630" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="quarantines (M:N)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="101" value="quarantines (M:N)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="102" value="quarantines (M:N)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="103" value="quarantines (M:N)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="erd-recall" name="04 Recall Targets">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="950" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;RecallAction&lt;/div&gt;&lt;div style=&quot;background-color:#FCE8CC;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;recall reference&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;reason&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;start date/time&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;optional closure date/time&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#FCE8CC;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="250" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Pack&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;pack code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="150" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;div style=&quot;font-family:Arial,sans-serif;&quot;&gt;&lt;div style=&quot;background-color:#203A5F;color:#ffffff;font-weight:bold;font-size:14px;padding:7px;text-align:left;&quot;&gt;Pallet&lt;/div&gt;&lt;div style=&quot;background-color:#DCE8F5;padding:3px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;pallet code&lt;/div&gt;&lt;div style=&quot;text-align:left;font-size:12px;padding:2px 7px;&quot;&gt;status&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;strokeColor=#203A5F;strokeWidth=1.5;fillColor=#DCE8F5;fontColor=#172B4D;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="450" width="200" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="recalls (M:N)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="101" value="recalls (M:N)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#B36A21;strokeWidth=1.5;fontSize=11;fontColor=#203A5F;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

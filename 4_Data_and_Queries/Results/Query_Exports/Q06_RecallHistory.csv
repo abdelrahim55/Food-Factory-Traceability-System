@@ -1,0 +1,6 @@
+﻿# Q06_RecallHistory | All recalls
+"RecallReference","Reason","ActionStatus","StartDateTime","ClosedDateTime","TargetCode"
+"R1","Label correction","Active","2026-12-23T10:00:00","","K04"
+"R1","Label correction","Active","2026-12-23T10:00:00","","P16"
+"R2","Label correction on earlier stock","Closed","2026-12-22T11:00:00","2026-12-23T00:00:00","K01"
+"R2","Label correction on earlier stock","Closed","2026-12-22T11:00:00","2026-12-23T00:00:00","P01"

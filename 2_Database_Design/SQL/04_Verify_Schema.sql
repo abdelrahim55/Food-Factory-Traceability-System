@@ -1,0 +1,20 @@
+-- 04_Verify_Schema.sql | Food factory | Use RUN_ALL.ps1 with a fresh database.
+SET NOCOUNT ON;
+SELECT 'Tables', COUNT(*) FROM sys.tables WHERE is_ms_shipped=0;
+IF (SELECT COUNT(*) FROM sys.tables WHERE is_ms_shipped=0)<>25 THROW 52005,'Unexpected Tables',1;
+PRINT 'PASS Tables';
+SELECT 'PKs', COUNT(*) FROM sys.key_constraints WHERE type='PK';
+IF (SELECT COUNT(*) FROM sys.key_constraints WHERE type='PK')<>25 THROW 52005,'Unexpected PKs',1;
+PRINT 'PASS PKs';
+SELECT 'FKs', COUNT(*) FROM sys.foreign_keys;
+IF (SELECT COUNT(*) FROM sys.foreign_keys)<>31 THROW 52005,'Unexpected FKs',1;
+PRINT 'PASS FKs';
+SELECT 'CHECKs', COUNT(*) FROM sys.check_constraints;
+IF (SELECT COUNT(*) FROM sys.check_constraints)<>28 THROW 52005,'Unexpected CHECKs',1;
+PRINT 'PASS CHECKs';
+SELECT 'Triggers', COUNT(*) FROM sys.triggers WHERE parent_class=1;
+IF (SELECT COUNT(*) FROM sys.triggers WHERE parent_class=1)<>24 THROW 52005,'Unexpected Triggers',1;
+PRINT 'PASS Triggers';
+SELECT 'Procedures', COUNT(*) FROM sys.procedures WHERE is_ms_shipped=0;
+IF (SELECT COUNT(*) FROM sys.procedures WHERE is_ms_shipped=0)<>1 THROW 52005,'Unexpected Procedures',1;
+PRINT 'PASS Procedures';

@@ -1,0 +1,7 @@
+﻿# Q08_BatchDetail | @BatchCode=B12
+BatchCode | RecipeName | VersionNumber | IngredientName | InternalLotCode | PlannedIngredientKg | LotKg
+------------------------------------------------------------------------
+B12 | Malt biscuit | 1 | Cane Sugar | L02 | 0.500 | 0.620
+B12 | Malt biscuit | 1 | Sunflower Oil | L03 | 0.400 | 0.400
+B12 | Malt biscuit | 1 | Malted Barley | L10 | 0.100 | 0.100
+B12 | Malt biscuit | 1 | Wheat Flour | L16 | 1.500 | 1.500

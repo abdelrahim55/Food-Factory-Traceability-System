@@ -1,0 +1,8 @@
+﻿# Q07_QuarantineImpact | Active actions
+ActionReference | Reason | PackCode | PalletCode
+------------------------------------------------------------------------
+Q1 | Seal inspection | K17 | P02
+Q1 | Seal inspection | K18 | P03
+Q1 | Seal inspection | K23 | P17
+Q1 | Seal inspection | K37 | P07
+Q1 | Seal inspection | K38 | P08

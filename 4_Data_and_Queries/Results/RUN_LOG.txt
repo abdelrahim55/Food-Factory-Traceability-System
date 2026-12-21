@@ -1,0 +1,139 @@
+﻿Database FoodFactoryTraceability_48c4e80e293c497286aa71bde3647d58
+2026-12-19 23:11:44Z 01_Create_Database.sql
+2026-12-19 23:11:44Z Changed database context to 'master'.
+2026-12-19 23:11:44Z 02_Create_Tables.sql
+2026-12-19 23:11:45Z 03_Integrity_Procedures_Triggers.sql
+2026-12-19 23:11:45Z 04_Verify_Schema.sql
+2026-12-19 23:11:45Z Tables 25
+2026-12-19 23:11:45Z PASS Tables
+2026-12-19 23:11:45Z PKs 25
+2026-12-19 23:11:45Z PASS PKs
+2026-12-19 23:11:45Z FKs 31
+2026-12-19 23:11:45Z PASS FKs
+2026-12-19 23:11:45Z CHECKs 28
+2026-12-19 23:11:45Z PASS CHECKs
+2026-12-19 23:11:45Z Triggers 24
+2026-12-19 23:11:45Z PASS Triggers
+2026-12-19 23:11:45Z Procedures 1
+2026-12-19 23:11:45Z PASS Procedures
+2026-12-19 23:11:45Z 05_Load_Sample_Data.sql
+2026-12-19 23:11:46Z 06_Validate_Sample_Data.sql
+2026-12-19 23:11:46Z PASS V01 Supplier minimum
+2026-12-19 23:11:46Z PASS V02 Ingredient minimum
+2026-12-19 23:11:46Z PASS V03 IngredientLot minimum
+2026-12-19 23:11:46Z PASS V04 Recipe minimum
+2026-12-19 23:11:46Z PASS V05 RecipeVersion minimum
+2026-12-19 23:11:46Z PASS V06 RecipeVersionIngredient minimum
+2026-12-19 23:11:46Z PASS V07 ProductionBatch minimum
+2026-12-19 23:11:46Z PASS V08 BatchLotConsumption minimum
+2026-12-19 23:11:46Z PASS V09 ReworkTransfer minimum
+2026-12-19 23:11:46Z PASS V10 Pack minimum
+2026-12-19 23:11:46Z PASS V11 Pallet minimum
+2026-12-19 23:11:46Z PASS V12 Shipment minimum
+2026-12-19 23:11:46Z PASS V13 Distributor minimum
+2026-12-19 23:11:46Z PASS V14 Shop minimum
+2026-12-19 23:11:46Z PASS V15 Delivery minimum
+2026-12-19 23:11:46Z PASS V16 Mixed pallet
+2026-12-19 23:11:47Z PASS V17 Two pallets
+2026-12-19 23:11:47Z PASS V18 Split and mix
+2026-12-19 23:11:47Z PASS V19 Diamond and chain
+2026-12-19 23:11:47Z PASS V20 Milk added
+2026-12-19 23:11:47Z PASS V21 Waiting stock
+2026-12-19 23:11:47Z PASS V22 Shop coverage
+2026-12-19 23:11:47Z PASS V23 Allergen overlap
+2026-12-19 23:11:47Z PASS V24 Quarantine history
+2026-12-19 23:11:47Z PASS V25 Recall history
+2026-12-19 23:11:47Z PASS V26 Missing external code
+2026-12-19 23:11:47Z PASS V27 Scale deviation
+2026-12-19 23:11:47Z PASS V28 Receipt and use
+2026-12-19 23:11:47Z PASS V29 Version window
+2026-12-19 23:11:47Z PASS V30 Transfer window
+2026-12-19 23:11:47Z PASS V31 Packing and dispatch
+2026-12-19 23:11:47Z PASS V32 Yield and available mass
+2026-12-19 23:11:47Z 07_Integrity_Tests.sql
+2026-12-19 23:11:47Z PASS I01 Duplicate SupplierCode rejected code 2627
+2026-12-19 23:11:47Z PASS I02 Ingredient lot with zero received quantity rejected code 547
+2026-12-19 23:11:47Z PASS I03 Usable quantity greater than received quantity rejected code 547
+2026-12-19 23:11:47Z PASS I04 Invalid supplier foreign key rejected code 547
+2026-12-19 23:11:47Z PASS I05 Duplicate recipe version number rejected code 2627
+2026-12-19 23:11:47Z PASS I06 Overlapping recipe effective periods rejected code 51012
+2026-12-19 23:11:47Z PASS I07 Approving an empty recipe version rejected code 51013
+2026-12-19 23:11:47Z PASS I08 Batch outside selected recipe version period rejected code 51016
+2026-12-19 23:11:47Z PASS I09 Zero planned recipe ingredient quantity rejected code 547
+2026-12-19 23:11:47Z PASS I10 Usable limit code 51017
+2026-12-19 23:11:47Z PASS I11 Reduce stock code 51011
+2026-12-19 23:11:47Z PASS I12 Blocked lot code 51018
+2026-12-19 23:11:47Z PASS I13 Late transfer code 51021
+2026-12-19 23:11:47Z PASS I14 Self transfer code 547
+2026-12-19 23:11:47Z PASS I15 Close B01 to B04 diamond code 51023
+2026-12-19 23:11:47Z PASS I16 Pack over limit code 51010
+2026-12-19 23:11:47Z PASS I17 Multiple batch output cuts code 51010
+2026-12-19 23:11:47Z PASS I18 Empty shipment code 51031
+2026-12-19 23:11:47Z PASS I19 Empty pallet code 51032
+2026-12-19 23:11:47Z PASS I20 Recalled pallet P16 code 51033
+2026-12-19 23:11:48Z PASS I21 Quarantine only code 51033
+2026-12-19 23:11:48Z PASS I22 Indirect lot hold code 51033
+2026-12-19 23:11:48Z PASS I23 Planned shipment code 51034
+2026-12-19 23:11:48Z PASS I24 Wrong distributor code 51034
+2026-12-19 23:11:48Z PASS I25 Early delivery code 51034
+2026-12-19 23:11:48Z PASS I26 Quarantine without targets code 51035
+2026-12-19 23:11:48Z PASS I27 Recall without targets code 51036
+2026-12-19 23:11:48Z PASS I28 Target history code 51037
+2026-12-19 23:11:48Z PASS I29 Lot origin code 51062
+2026-12-19 23:11:48Z PASS I30 Exclude existing start code 51014
+2026-12-19 23:11:48Z PASS I31 Change used number code 51063
+2026-12-19 23:11:48Z PASS I32 Remove used ingredient code 51064
+2026-12-19 23:11:48Z PASS I33 Add used ingredient code 51064
+2026-12-19 23:11:48Z PASS I34 Closed target code 51056
+2026-12-19 23:11:48Z PASS I35 Shift completion code 51065
+2026-12-19 23:11:48Z PASS I36 Version rollover code 0
+2026-12-19 23:11:48Z PASS I37 Mixed pallet accepted code 0
+2026-12-19 23:11:48Z Q01_ForwardTrace | @LotCode=L01 | 9 rows
+2026-12-19 23:11:48Z Q01_ForwardTrace_LoosePacks | @LotCode=L01 | 1 rows
+2026-12-19 23:11:48Z Additional Q01 check for L02 returned 17 pallets
+2026-12-19 23:11:48Z Q02_BackwardTrace | @PackCode=K06 | 5 rows
+2026-12-19 23:11:48Z Q03_AllergenVersions | @Allergen=Milk | 4 rows
+2026-12-19 23:11:48Z Q04_ReworkTotals | All batches | 20 rows
+2026-12-19 23:11:48Z Q05_Destinations | @LotCode=L01 | 9 rows
+2026-12-19 23:11:48Z Q06_RecallHistory | All recalls | 4 rows
+2026-12-19 23:11:48Z Q07_QuarantineImpact | Active actions | 5 rows
+2026-12-19 23:11:48Z Q08_BatchDetail | @BatchCode=B12 | 4 rows
+2026-12-19 23:11:48Z 09_Readiness_Check.sql
+2026-12-19 23:11:48Z PASS enabled foreign_keys
+2026-12-19 23:11:48Z PASS enabled check_constraints
+2026-12-19 23:11:49Z PASS enabled triggers
+2026-12-19 23:11:49Z Supplier 15
+2026-12-19 23:11:49Z Ingredient 15
+2026-12-19 23:11:49Z IngredientLot 16
+2026-12-19 23:11:49Z Recipe 15
+2026-12-19 23:11:49Z RecipeVersion 17
+2026-12-19 23:11:49Z RecipeVersionIngredient 67
+2026-12-19 23:11:49Z Allergen 5
+2026-12-19 23:11:49Z IngredientAllergen 7
+2026-12-19 23:11:49Z ProductionBatch 20
+2026-12-19 23:11:49Z BatchLotConsumption 76
+2026-12-19 23:11:49Z Distributor 15
+2026-12-19 23:11:49Z Shipment 15
+2026-12-19 23:11:49Z Pallet 17
+2026-12-19 23:11:49Z Pack 40
+2026-12-19 23:11:49Z ReworkTransfer 15
+2026-12-19 23:11:49Z Shop 15
+2026-12-19 23:11:49Z Delivery 19
+2026-12-19 23:11:49Z QuarantineAction 2
+2026-12-19 23:11:49Z QuarantineIngredientLot 2
+2026-12-19 23:11:49Z QuarantineProductionBatch 2
+2026-12-19 23:11:49Z QuarantinePack 2
+2026-12-19 23:11:49Z QuarantinePallet 2
+2026-12-19 23:11:49Z RecallAction 2
+2026-12-19 23:11:49Z RecallPack 2
+2026-12-19 23:11:49Z RecallPallet 2
+2026-12-19 23:11:49Z 10_Smoke_Tests.sql
+2026-12-19 23:11:49Z PASS Q01 ForwardTrace
+2026-12-19 23:11:49Z PASS Q02 BackwardTrace
+2026-12-19 23:11:49Z PASS Q03 AllergenVersions
+2026-12-19 23:11:49Z PASS Q04 ReworkTotals
+2026-12-19 23:11:49Z PASS Q05 Destinations
+2026-12-19 23:11:49Z PASS Q06 RecallHistory
+2026-12-19 23:11:49Z PASS Q07 QuarantineImpact
+2026-12-19 23:11:49Z PASS Q08 BatchDetail
+2026-12-19 23:11:49Z Tests passed=86 failed=0
